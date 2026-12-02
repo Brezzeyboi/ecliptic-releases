@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "eclipse-client",
-  "version": "1.0.0-beta-14",
+  "version": "1.0.0-beta-16",
   "channel": "beta",
-  "notes": "# Ecliptic Launcher - Beta 14\r\n\r\n## Fix\r\n\r\n- Fixed playit account linking failing with \"Agent version must be at most 30 characters\". Initial setup and approval polling now share a shorter, length-limited version value.\r\n- Existing playit links, keys, servers and installations are kept.\r\n\r\n## Before testing\r\n\r\nThis Windows x64 hotfix updates Beta 13. Update through Ecliptic or install **Ecliptic-Setup.exe**. If linking previously failed, generate a fresh claim after updating and approve it in your browser. The anonymous setup request and version-length regression passed; completing a claim still requires your browser approval.\r\n",
+  "notes": "# Ecliptic Launcher — Beta 16\r\n\r\n## Getting started\r\n\r\n- Quick Setup lets you choose a look, set Minecraft memory, import existing installations and choose a social username. An optional tour points out controls across the launcher.\r\n- Browser sign-in pairs the launcher with your Ecliptic account. Friends brings requests, invitations and recent players into one place. Friends and account cosmetics require a verified email.\r\n\r\n## Managing installations\r\n\r\n- Java Manager installs, verifies, disables and removes managed Java runtimes. Choose Mojang, Temurin or Zulu where available. Storage shows the size of each registered installation and the rest of your launcher files.\r\n- Installed Mods shows actionable conflicts and standalone dependencies. Bulk updates check dependent mods together. Addon galleries support zoom and saving images.\r\n- The game console follows new lines when you are at the bottom. Crash notifications let you choose whether to share a redacted log through mclo.gs. Set your own CurseForge key in Settings → API.\r\n- Local Java server status shows latency and player counts. Appearance adds more control over Liquid Glass and a lower-cost rendering option.\r\n\r\n## Windows Setup\r\n\r\n- Setup includes a tour of the launcher while it downloads. Uninstall keeps your data by default.\r\n- New installations default to `%LOCALAPPDATA%\\Programs\\Ecliptic`. Setup and updates continue to use an existing installation's path.\r\n\r\n## Before testing\r\n\r\nUse **Ecliptic-Setup.exe** for a Windows x64 installation or update from your existing beta. Test mod updates on a copied instance when the installed mods are important to your world. The uninstaller guards older or custom install roots that contain the active profile directory.\r\n",
   "components": [
     {
       "id": "app",
@@ -11,20 +11,10 @@
       "required": true,
       "target": "",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-13/app.zip",
-      "download_size": 134232099,
-      "installed_size": 168481280,
-      "sha256": "acea66893da4eeae74d5416b8a0da9799e5a71e4e9b758fcfd97d8d73278e728",
-      "deltas": [
-        {
-          "format": "msdelta-zip-v1",
-          "from_version": "1.0.0-beta-14",
-          "from_sha256": "571bb5d231044cad3fe9d18408098095c05dc6c2c64175b3333cfb0ddc65b696",
-          "sha256": "c00bfcc243a4804afdf26c7c53cc1fc8dc9d603c0c407225b30bacfcd8bbe82b",
-          "download_size": 3614154,
-          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-14/app-from-v1.0.0-beta-13.delta.zip"
-        }
-      ]
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-16/app.zip",
+      "download_size": 111097286,
+      "installed_size": 145917440,
+      "sha256": "fb889ff6df7f51d5594adec070bb2f4fa805c6b96fceebc50fa92eb85f2678de"
     },
     {
       "id": "jre21",
@@ -32,10 +22,10 @@
       "required": false,
       "target": "java/jre21",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-14/jre21.zip",
-      "download_size": 43068087,
-      "installed_size": 126926148,
-      "sha256": "588704423c20cda67ff5e5a1eacf8cd63ab33ed81a2c47e8bed12cd461bc61c9"
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-16/jre21.zip",
+      "download_size": 43074741,
+      "installed_size": 126947563,
+      "sha256": "79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399"
     },
     {
       "id": "jre25",
@@ -43,10 +33,10 @@
       "required": false,
       "target": "java/jre25",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-14/jre25.zip",
-      "download_size": 43389056,
-      "installed_size": 127043194,
-      "sha256": "0f350587837460e34ffc2fe0d1e74ddec39a5fb86f4842d2c2814ce92853bd7e"
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.0-beta-16/jre25.zip",
+      "download_size": 43398639,
+      "installed_size": 127063172,
+      "sha256": "de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10"
     }
   ]
 }
