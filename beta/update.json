@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "eclipse-client",
-  "version": "1.0.5-beta-16",
+  "version": "1.0.6-beta-16",
   "channel": "beta",
-  "notes": "# Ecliptic Launcher — Beta 16.1\r\n\r\n## Link a Microsoft player\r\n\r\n- In the account picker, select your Microsoft player and choose **Link Ecliptic account**. Sign in to Ecliptic and verify its email to use your existing Friends profile and owned Ecliptic cosmetics while playing as your Microsoft player.\r\n- Check the Ecliptic email shown in the dialog before selecting **Link**. After pairing, **Manage linked account** shows the connection and the **Disconnect** action.\r\n- An Ecliptic account has one optional permanent offline username and one Microsoft player slot. Set up either player in [Account Settings](https://eclipticmc.online/settings#player-profiles).\r\n\r\n## Quick Setup\r\n\r\n- The welcome title and actions sit in the center of the launcher scene.\r\n\r\n## Windows\r\n\r\n- Ecliptic moves existing launcher preferences and sign-in data to its own Windows app ID on first launch. The updater repairs matching shortcuts and ships a single launcher executable.\r\n\r\n## Before testing\r\n\r\nUpdate from Beta 16 or download **Ecliptic-Setup.exe** for Windows x64. Use current Setup if you’re coming from a release before Beta 6. Pairing requires a Microsoft account that owns Minecraft Java Edition and a verified Ecliptic email. The launcher build version is `1.0.5-beta-16` so installed updaters can recognize it as newer.\r\n",
+  "notes": "# Ecliptic Launcher Beta 16.2\r\n\r\nThe Windows updater now uses Setup’s winter artwork, snowfall and glass\r\nprogress strip. See what the update is doing, how fast it’s downloading and\r\nwhen you can cancel.\r\n\r\n## Before testing\r\n\r\nYour existing updater installs this patch. The redesigned screen appears the\r\nnext time you update. To preview it after installing Beta 16.2, run\r\n`app\\maintenance\\Ecliptic-Updater.exe --preview update` from your installation\r\nfolder.\r\n",
   "components": [
     {
       "id": "app",
@@ -11,18 +11,18 @@
       "required": true,
       "target": "",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.5-beta-16/app.zip",
-      "download_size": 110758086,
-      "installed_size": 145299456,
-      "sha256": "548269ef8bb86d1b1cff7e1637af2a5dba3c5be0e653aa56dfd9b62880c35f64",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.6-beta-16/app.zip",
+      "download_size": 112795809,
+      "installed_size": 147421184,
+      "sha256": "bc0eb10f6c26a321cab9ad7c687099e68facb8a18cb3184e784f531d8af64c29",
       "deltas": [
         {
           "format": "msdelta-zip-v1",
-          "from_version": "1.0.0-beta-16",
-          "from_sha256": "fb889ff6df7f51d5594adec070bb2f4fa805c6b96fceebc50fa92eb85f2678de",
-          "sha256": "8c41111237c6fe1d395ec6276c38236467f2b4bfe5b35cf2ff57d15b20a36275",
-          "download_size": 4588738,
-          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.5-beta-16/app-from-v1.0.0-beta-16.delta.zip"
+          "from_version": "1.0.5-beta-16",
+          "from_sha256": "548269ef8bb86d1b1cff7e1637af2a5dba3c5be0e653aa56dfd9b62880c35f64",
+          "sha256": "f5b98df9b2e2f029959d661812f1c6ac3d0247c68bcae3890dc45f7799067fe1",
+          "download_size": 4653897,
+          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.6-beta-16/app-from-v1.0.5-beta-16.delta.zip"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "required": false,
       "target": "java/jre21",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.5-beta-16/jre21.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.6-beta-16/jre21.zip",
       "download_size": 43074741,
       "installed_size": 126947563,
       "sha256": "79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399"
@@ -43,7 +43,7 @@
       "required": false,
       "target": "java/jre25",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.5-beta-16/jre25.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.6-beta-16/jre25.zip",
       "download_size": 43398639,
       "installed_size": 127063172,
       "sha256": "de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10"
