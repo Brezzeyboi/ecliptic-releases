@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "eclipse-client",
-  "version": "1.0.7-beta-16",
+  "version": "1.0.8-beta-16",
   "channel": "beta",
-  "notes": "# Ecliptic Launcher Beta 16.3\r\n\r\nThis patch adds signed update manifests, Start with Windows, and safer\r\nWindows uninstall cleanup.\r\n\r\n- Beta 16.3 verifies each future update offer before displaying it and\r\n  checks it again before handing off to the updater. The updater verifies\r\n  the downloaded packages before installing them.\r\n- Start with Windows opens Ecliptic in the system tray at sign-in. Open it\r\n  from the tray whenever you're ready. Turn it off in **Settings → General**.\r\n  Later updates preserve that choice.\r\n- The uninstaller limits cleanup to Ecliptic's recorded installation files.\r\n  Its keep-data option preserves launcher data.\r\n\r\n## Before testing\r\n\r\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\r\nwarning. Use the official download and compare the installer's SHA-256 with\r\n`SHA256SUMS.txt`. Keep your antivirus enabled. The pinned update verification\r\nstarts once Beta 16.3 is installed.\r\n",
+  "notes": "# Ecliptic Launcher Beta 16.4\r\n\r\n- Partner server links open Ecliptic and look for a compatible Minecraft\r\n  installation. If one is missing, you can create a Vanilla instance with a\r\n  supported version selected before joining.\r\n- Windows Setup, Updater and Uninstaller show the published version in their\r\n  file details. The launcher refreshes the installed updater from its app\r\n  package before handing off an update.\r\n- Removed unused launcher assets and retired interface code from the source\r\n  package.\r\n\r\n## Before testing\r\n\r\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\r\nwarning. Use the official GitHub download and compare the installer's SHA-256\r\nwith `SHA256SUMS.txt`. Update metadata is signed, and the updater verifies\r\ndownloaded files before installing them.\r\n",
   "components": [
     {
       "id": "app",
@@ -11,18 +11,18 @@
       "required": true,
       "target": "",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/app.zip",
-      "download_size": 113009421,
-      "installed_size": 147686400,
-      "sha256": "6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app.zip",
+      "download_size": 107815278,
+      "installed_size": 142389248,
+      "sha256": "e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98",
       "deltas": [
         {
           "format": "msdelta-zip-v1",
-          "from_version": "1.0.6-beta-16",
-          "from_sha256": "bc0eb10f6c26a321cab9ad7c687099e68facb8a18cb3184e784f531d8af64c29",
-          "sha256": "8c9a5690b145e41d2f75ae1793a8549743eefdc44864ebf609120f19b1998c82",
-          "download_size": 7085348,
-          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/app-from-v1.0.6-beta-16.delta.zip"
+          "from_version": "1.0.7-beta-16",
+          "from_sha256": "6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743",
+          "sha256": "d09fdfb2ed311aaf85ffbb09468aceaca7b2e45aaff6056e1d7f5f3b5d4dec01",
+          "download_size": 4636970,
+          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app-from-v1.0.7-beta-16.delta.zip"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "required": false,
       "target": "java/jre21",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/jre21.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre21.zip",
       "download_size": 43074741,
       "installed_size": 126947563,
       "sha256": "79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399"
@@ -43,12 +43,12 @@
       "required": false,
       "target": "java/jre25",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/jre25.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre25.zip",
       "download_size": 43398639,
       "installed_size": 127063172,
       "sha256": "de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10"
     }
   ],
-  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.7-beta-16\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 16.3\\r\\n\\r\\nThis patch adds signed update manifests, Start with Windows, and safer\\r\\nWindows uninstall cleanup.\\r\\n\\r\\n- Beta 16.3 verifies each future update offer before displaying it and\\r\\n  checks it again before handing off to the updater. The updater verifies\\r\\n  the downloaded packages before installing them.\\r\\n- Start with Windows opens Ecliptic in the system tray at sign-in. Open it\\r\\n  from the tray whenever you're ready. Turn it off in **Settings → General**.\\r\\n  Later updates preserve that choice.\\r\\n- The uninstaller limits cleanup to Ecliptic's recorded installation files.\\r\\n  Its keep-data option preserves launcher data.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\\r\\nwarning. Use the official download and compare the installer's SHA-256 with\\r\\n`SHA256SUMS.txt`. Keep your antivirus enabled. The pinned update verification\\r\\nstarts once Beta 16.3 is installed.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/app.zip\",\"download_size\":113009421,\"installed_size\":147686400,\"sha256\":\"6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743\",\"deltas\":[{\"format\":\"msdelta-zip-v1\",\"from_version\":\"1.0.6-beta-16\",\"from_sha256\":\"bc0eb10f6c26a321cab9ad7c687099e68facb8a18cb3184e784f531d8af64c29\",\"sha256\":\"8c9a5690b145e41d2f75ae1793a8549743eefdc44864ebf609120f19b1998c82\",\"download_size\":7085348,\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/app-from-v1.0.6-beta-16.delta.zip\"}]},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.7-beta-16/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1796304692,\"expires_at\":1798896692}",
-  "manifest_signature": "LW76CxA4Zgh57VgJESyxRFAhgV61E2hutsQvoIc7sX7TqspYKFtzbpCDm6WD9yMR50bpxnRttU4FIeInKGDuT9T49JxmYrfEWgiKTJaN4ch/shRHB9ne+gMQGDrVE2jYIjsHk2LMOw8LiO90urtsRiG5/OH2qmM52ctYeDqn7jiA1Uo9uw1r7YDNjkjAL+bxlShMXrlQ2BBK15C4RcoAGjZ/NI0b3TdFyiNaqz0dC3u0sYevye6waCWiaq+X2RDUECYzRrLfWmfSCXLBCujU+q3aOpATblhINbpNC2HA97CGWbwlY6LSPGg/tItM9euO7rdKBZUV4U/lHIWpp9RuyZdjTIh8p/JwIA+VXn1FbpOqtajfBigSkLTR3/YDpVfeZXHAZgvA3sskRyJjKVggLoF3zucti2qKIQGipxt7MKM8+xoazwSGrD/Ua5mN1KPjY4TjZzW/gHJVI0rGQCnmxQRM5MNGpoiu4stFYVvOQVed7grymIoUWtSthzjtAbZA"
+  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.8-beta-16\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 16.4\\r\\n\\r\\n- Partner server links open Ecliptic and look for a compatible Minecraft\\r\\n  installation. If one is missing, you can create a Vanilla instance with a\\r\\n  supported version selected before joining.\\r\\n- Windows Setup, Updater and Uninstaller show the published version in their\\r\\n  file details. The launcher refreshes the installed updater from its app\\r\\n  package before handing off an update.\\r\\n- Removed unused launcher assets and retired interface code from the source\\r\\n  package.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\\r\\nwarning. Use the official GitHub download and compare the installer's SHA-256\\r\\nwith `SHA256SUMS.txt`. Update metadata is signed, and the updater verifies\\r\\ndownloaded files before installing them.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app.zip\",\"download_size\":107815278,\"installed_size\":142389248,\"sha256\":\"e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98\",\"deltas\":[{\"format\":\"msdelta-zip-v1\",\"from_version\":\"1.0.7-beta-16\",\"from_sha256\":\"6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743\",\"sha256\":\"d09fdfb2ed311aaf85ffbb09468aceaca7b2e45aaff6056e1d7f5f3b5d4dec01\",\"download_size\":4636970,\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app-from-v1.0.7-beta-16.delta.zip\"}]},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1796401031,\"expires_at\":1798993031}",
+  "manifest_signature": "fC4SzMR4havsPiUjZkXuH/COLCPgMxpIu5YBxHZna5MxtjeYrkXfTaqVcZwh5PdujQHZjjTN+fWpvcse8TBltZ0jEEEIIGWr5WGpnEdb2LrrJT8mgCyN/FkuWZh5GJ9AJlo13nH8ENQLafYmqL9LrbCGKCKbAQstL3xJS/1N0XTCrGJ11eKejjO2vPbivzsaMRV9RO8dmdv8vutw8Ot98+t0+JXBEDODnhwtBPlvywsw/TJAZ4piNYDDt2B0igw9l5KlGsLit6PlB7sqO2cgS2/eVQ03HPa9mFEpFOct1QXnHY/+htR2h6M1Z7X0MTB4QUUtJGXlqkvu8JNJZP7Rwy5n5pUVZfe5YoHFOnoogf94Ct8eExpYIGEZuUiPRYs4pLFXWZbjlB7Xwp+wUrrHmdX7QelFu6sRDuqQq09G9gqHtJC2QwtnC+1UefdR9E5QEaZigaPCxJGJYfhRosPnWPKGWTDSJ0OeOT4biqAdax9sVtWJIxNvd30iaJSu30MS"
 }
