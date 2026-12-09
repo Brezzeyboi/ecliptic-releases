@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "eclipse-client",
-  "version": "1.0.8-beta-16",
+  "version": "1.0.10-beta-17",
   "channel": "beta",
-  "notes": "# Ecliptic Launcher Beta 16.4\r\n\r\n- Partner server links open Ecliptic and look for a compatible Minecraft\r\n  installation. If one is missing, you can create a Vanilla instance with a\r\n  supported version selected before joining.\r\n- Windows Setup, Updater and Uninstaller show the published version in their\r\n  file details. The launcher refreshes the installed updater from its app\r\n  package before handing off an update.\r\n- Removed unused launcher assets and retired interface code from the source\r\n  package.\r\n\r\n## Before testing\r\n\r\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\r\nwarning. Use the official GitHub download and compare the installer's SHA-256\r\nwith `SHA256SUMS.txt`. Update metadata is signed, and the updater verifies\r\ndownloaded files before installing them.\r\n",
+  "notes": "# Ecliptic Launcher Beta 17\r\n\r\n- Choose P2P in the server setup wizard or in **Server Manager → Settings → Sharing**. Share with selected friends, all friends, or anyone with your invite link. A verified Ecliptic account is required, and you can add a join code.\r\n- Open Minecraft Multiplayer’s **Ecliptic** tab for invitations, published servers you host, and servers you’ve joined. Rows use the server’s real ping, player count, MOTD, icon, and banner when available.\r\n- Send singleplayer world invitations from Friends. Managed server links open in Ecliptic so you can review the invite and select a compatible instance.\r\n- Adjust RAM per server from Server Manager. Changes apply at the next server start.\r\n- Playit.gg remembers the tunnel assigned to each server. Brief provider interruptions no longer clear a known address.\r\n\r\n## Before testing\r\n\r\nThe Windows installer is unsigned, so Windows may show an unknown-publisher warning. Use the official GitHub download and compare its SHA-256 with `SHA256SUMS.txt`. The launcher and updater verify signed update metadata and check the downloaded package before applying it.\r\n\r\nManaged-server joins passed in real Minecraft on Java 8, 17, 21, and 25 using a local WebRTC test setup. A join between two accounts on separate networks is still unverified. P2P uses a direct connection, so some networks may require switching to Playit.gg.\r\n",
   "components": [
     {
       "id": "app",
@@ -11,18 +11,18 @@
       "required": true,
       "target": "",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app.zip",
-      "download_size": 107815278,
-      "installed_size": 142389248,
-      "sha256": "e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/app.zip",
+      "download_size": 108125409,
+      "installed_size": 143363584,
+      "sha256": "f6bc684d46d038ae4f9ec86031c34f59badfa075da045b0bb149db18d1b469ef",
       "deltas": [
         {
           "format": "msdelta-zip-v1",
-          "from_version": "1.0.7-beta-16",
-          "from_sha256": "6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743",
-          "sha256": "d09fdfb2ed311aaf85ffbb09468aceaca7b2e45aaff6056e1d7f5f3b5d4dec01",
-          "download_size": 4636970,
-          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app-from-v1.0.7-beta-16.delta.zip"
+          "from_version": "1.0.8-beta-16",
+          "from_sha256": "e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98",
+          "sha256": "0d74a7be83525ceb5af38e96894072f5ace0ff1d2a4ba0a6b4fa7891a51f334f",
+          "download_size": 5414664,
+          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/app-from-v1.0.8-beta-16.delta.zip"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "required": false,
       "target": "java/jre21",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre21.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/jre21.zip",
       "download_size": 43074741,
       "installed_size": 126947563,
       "sha256": "79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399"
@@ -43,12 +43,12 @@
       "required": false,
       "target": "java/jre25",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre25.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/jre25.zip",
       "download_size": 43398639,
       "installed_size": 127063172,
       "sha256": "de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10"
     }
   ],
-  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.8-beta-16\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 16.4\\r\\n\\r\\n- Partner server links open Ecliptic and look for a compatible Minecraft\\r\\n  installation. If one is missing, you can create a Vanilla instance with a\\r\\n  supported version selected before joining.\\r\\n- Windows Setup, Updater and Uninstaller show the published version in their\\r\\n  file details. The launcher refreshes the installed updater from its app\\r\\n  package before handing off an update.\\r\\n- Removed unused launcher assets and retired interface code from the source\\r\\n  package.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThe Windows installer is unsigned, so Windows may show an unknown-publisher\\r\\nwarning. Use the official GitHub download and compare the installer's SHA-256\\r\\nwith `SHA256SUMS.txt`. Update metadata is signed, and the updater verifies\\r\\ndownloaded files before installing them.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app.zip\",\"download_size\":107815278,\"installed_size\":142389248,\"sha256\":\"e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98\",\"deltas\":[{\"format\":\"msdelta-zip-v1\",\"from_version\":\"1.0.7-beta-16\",\"from_sha256\":\"6ebfd544ca5bc3046aab26fbb5b2aa1aad4301e21fe256ce4fd1333a0db7d743\",\"sha256\":\"d09fdfb2ed311aaf85ffbb09468aceaca7b2e45aaff6056e1d7f5f3b5d4dec01\",\"download_size\":4636970,\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/app-from-v1.0.7-beta-16.delta.zip\"}]},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.8-beta-16/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1796401031,\"expires_at\":1798993031}",
-  "manifest_signature": "fC4SzMR4havsPiUjZkXuH/COLCPgMxpIu5YBxHZna5MxtjeYrkXfTaqVcZwh5PdujQHZjjTN+fWpvcse8TBltZ0jEEEIIGWr5WGpnEdb2LrrJT8mgCyN/FkuWZh5GJ9AJlo13nH8ENQLafYmqL9LrbCGKCKbAQstL3xJS/1N0XTCrGJ11eKejjO2vPbivzsaMRV9RO8dmdv8vutw8Ot98+t0+JXBEDODnhwtBPlvywsw/TJAZ4piNYDDt2B0igw9l5KlGsLit6PlB7sqO2cgS2/eVQ03HPa9mFEpFOct1QXnHY/+htR2h6M1Z7X0MTB4QUUtJGXlqkvu8JNJZP7Rwy5n5pUVZfe5YoHFOnoogf94Ct8eExpYIGEZuUiPRYs4pLFXWZbjlB7Xwp+wUrrHmdX7QelFu6sRDuqQq09G9gqHtJC2QwtnC+1UefdR9E5QEaZigaPCxJGJYfhRosPnWPKGWTDSJ0OeOT4biqAdax9sVtWJIxNvd30iaJSu30MS"
+  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.10-beta-17\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 17\\r\\n\\r\\n- Choose P2P in the server setup wizard or in **Server Manager → Settings → Sharing**. Share with selected friends, all friends, or anyone with your invite link. A verified Ecliptic account is required, and you can add a join code.\\r\\n- Open Minecraft Multiplayer’s **Ecliptic** tab for invitations, published servers you host, and servers you’ve joined. Rows use the server’s real ping, player count, MOTD, icon, and banner when available.\\r\\n- Send singleplayer world invitations from Friends. Managed server links open in Ecliptic so you can review the invite and select a compatible instance.\\r\\n- Adjust RAM per server from Server Manager. Changes apply at the next server start.\\r\\n- Playit.gg remembers the tunnel assigned to each server. Brief provider interruptions no longer clear a known address.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThe Windows installer is unsigned, so Windows may show an unknown-publisher warning. Use the official GitHub download and compare its SHA-256 with `SHA256SUMS.txt`. The launcher and updater verify signed update metadata and check the downloaded package before applying it.\\r\\n\\r\\nManaged-server joins passed in real Minecraft on Java 8, 17, 21, and 25 using a local WebRTC test setup. A join between two accounts on separate networks is still unverified. P2P uses a direct connection, so some networks may require switching to Playit.gg.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/app.zip\",\"download_size\":108125409,\"installed_size\":143363584,\"sha256\":\"f6bc684d46d038ae4f9ec86031c34f59badfa075da045b0bb149db18d1b469ef\",\"deltas\":[{\"format\":\"msdelta-zip-v1\",\"from_version\":\"1.0.8-beta-16\",\"from_sha256\":\"e213db9b0fd0a634005cd124c6829cda9f1378ca183394f0d4ce82a5152ebf98\",\"sha256\":\"0d74a7be83525ceb5af38e96894072f5ace0ff1d2a4ba0a6b4fa7891a51f334f\",\"download_size\":5414664,\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/app-from-v1.0.8-beta-16.delta.zip\"}]},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.10-beta-17/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1796856337,\"expires_at\":1799448337}",
+  "manifest_signature": "cUfRgLJX55rrkIeT9CF6wUugXdFMTD4OG9ZbOqPeizAjsIjvbe2NTLxjVTGZtnQYYIE2giXeRk7nEiGzaAlOOj+U68bhJDOGu3AqScc10fK4UvD79vhYJScCSEa52KxwBXYFIp4orG4iFxc39SAE+/zqAfoTB3VEqVSIespe7x6Uv0K8dJfO8vuFeL1zM8C8Ukd0yvplWn7TWj6q3ocQn6t7r1YXnPEuLCjF8ZEnbq7pwBKTgsWA4qPNXUh4qGvxqgohsQThOUs1PCge5iK1l2gpDBMaWIOD8eSIKSGG9J0seezqhLgXx3VKBiBLqwszVaXnjNeEn0gU1vHcZZ6f/gy5e++qA4U9tSHJUfHG6atwJ6xc3sQKQTMDUvE2X4tIcZSzIunv/aWhKW3ZHiYBYrinDCv7Hyf2wGMUQlnZyC94qJvw6l+DdcBayjVmp98gu5xjmpzXeaIoavAMJqgp+ydlqAx6Zs+syMrtETquz0dVPEN4ncUkLaF39zICo81e"
 }
