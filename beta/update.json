@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "eclipse-client",
-  "version": "1.0.12-beta-17",
+  "version": "1.0.13-beta-17",
   "channel": "beta",
-  "notes": "# Ecliptic Launcher Beta 17.1\r\n\r\n- **Faster startup.** Update checks and local preparation run together. The splash can finish without waiting for installation contents or play history. The Library reuses recent file scans across sections and refreshes after edits or a game exit.\r\n- **Fewer sign-in prompts.** Ecliptic renews saved sessions across launcher processes. Temporary connection failures preserve the last confirmed account status and Microsoft link while the launcher retries. Friends reconnects after a failed initial request.\r\n- **Protected P2P joins.** Authorization stays active through the code check and Minecraft connection. Supported versions use Minecraft’s masked input dialog. Older versions keep a compatible prompt. Shared servers keep their server icon, ping and player count on Minecraft’s native rows.\r\n- **Lower initial server memory use.** Managed servers start with a smaller Java heap and can grow to the limit set in Server Manager.\r\n\r\n## Before testing\r\n\r\nThe Windows installer is unsigned and Windows may display an unknown-publisher warning. Download from the official release and compare Setup’s SHA-256 with `SHA256SUMS.txt`. The launcher and updater verify signed update metadata and check package hashes before installing an update.\r\n\r\nThe protected join was checked with an isolated WebRTC connection and real Minecraft 26.3. A live join across two separate networks remains unverified. Startup checks used controlled disk and network delays. Actual startup time varies with the installation and storage.\r\n",
+  "notes": "# Ecliptic Launcher Beta 17.2\r\n\r\nInstall or update to Beta 17.2 to get support for Ecliptic’s tester channel. The public launcher is available to everyone. Future private previews appear in the launcher when you sign in with an owner-approved tester account.\r\n\r\n- **Friends:** See which invitations you’ve read, distinguish sent and received invites, and keep the last available server artwork. Recent filters out players you’ve already added.\r\n- **Servers:** Set RAM in GB, choose compatible Minecraft versions and server software, and edit supported properties before first start. Playit uses the same pairing flow in Settings and the server wizard.\r\n- **Updates:** Go to **Settings → About Ecliptic → Check for updates** to check for available builds.\r\n\r\n## Before testing\r\n\r\nThis is the same Windows installer tested in the private preview. The Windows installer is unsigned. Ecliptic verifies signed update metadata and checks the downloaded components before installing them.\r\n",
   "components": [
     {
       "id": "app",
@@ -11,20 +11,10 @@
       "required": true,
       "target": "",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/app.zip",
-      "download_size": 108244532,
-      "installed_size": 143703040,
-      "sha256": "e56b52050c9d722ea4ed84d131ad62c83e6f6cb9fa5dd122f6f7eb6e64603737",
-      "deltas": [
-        {
-          "format": "msdelta-zip-v1",
-          "from_version": "1.0.10-beta-17",
-          "from_sha256": "f6bc684d46d038ae4f9ec86031c34f59badfa075da045b0bb149db18d1b469ef",
-          "sha256": "2966cf0851e57b8acedd0be6a4327d96207f683da11c3ee1a8aa14a7f3ad81a8",
-          "download_size": 5188042,
-          "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/app-from-v1.0.10-beta-17.delta.zip"
-        }
-      ]
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/app.zip",
+      "download_size": 108354152,
+      "installed_size": 144005120,
+      "sha256": "ee537dd5b8f838a312c77e3d1f0776e619be6da7543af3475dbcc58f60a3bad7"
     },
     {
       "id": "jre21",
@@ -32,7 +22,7 @@
       "required": false,
       "target": "java/jre21",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/jre21.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/jre21.zip",
       "download_size": 43074741,
       "installed_size": 126947563,
       "sha256": "79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399"
@@ -43,12 +33,12 @@
       "required": false,
       "target": "java/jre25",
       "format": "zip",
-      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/jre25.zip",
+      "url": "https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/jre25.zip",
       "download_size": 43398639,
       "installed_size": 127063172,
       "sha256": "de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10"
     }
   ],
-  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.12-beta-17\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 17.1\\r\\n\\r\\n- **Faster startup.** Update checks and local preparation run together. The splash can finish without waiting for installation contents or play history. The Library reuses recent file scans across sections and refreshes after edits or a game exit.\\r\\n- **Fewer sign-in prompts.** Ecliptic renews saved sessions across launcher processes. Temporary connection failures preserve the last confirmed account status and Microsoft link while the launcher retries. Friends reconnects after a failed initial request.\\r\\n- **Protected P2P joins.** Authorization stays active through the code check and Minecraft connection. Supported versions use Minecraft’s masked input dialog. Older versions keep a compatible prompt. Shared servers keep their server icon, ping and player count on Minecraft’s native rows.\\r\\n- **Lower initial server memory use.** Managed servers start with a smaller Java heap and can grow to the limit set in Server Manager.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThe Windows installer is unsigned and Windows may display an unknown-publisher warning. Download from the official release and compare Setup’s SHA-256 with `SHA256SUMS.txt`. The launcher and updater verify signed update metadata and check package hashes before installing an update.\\r\\n\\r\\nThe protected join was checked with an isolated WebRTC connection and real Minecraft 26.3. A live join across two separate networks remains unverified. Startup checks used controlled disk and network delays. Actual startup time varies with the installation and storage.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/app.zip\",\"download_size\":108244532,\"installed_size\":143703040,\"sha256\":\"e56b52050c9d722ea4ed84d131ad62c83e6f6cb9fa5dd122f6f7eb6e64603737\",\"deltas\":[{\"format\":\"msdelta-zip-v1\",\"from_version\":\"1.0.10-beta-17\",\"from_sha256\":\"f6bc684d46d038ae4f9ec86031c34f59badfa075da045b0bb149db18d1b469ef\",\"sha256\":\"2966cf0851e57b8acedd0be6a4327d96207f683da11c3ee1a8aa14a7f3ad81a8\",\"download_size\":5188042,\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/app-from-v1.0.10-beta-17.delta.zip\"}]},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.12-beta-17/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1797000166,\"expires_at\":1799592166}",
-  "manifest_signature": "vkU9ROTMJUK3rzyDaMPQ64jknYCp+NOdyjj/c1UzRu2TcMqm0Ru2LdAXWuW2C5Dcv7itcnYZQze8e29imp98VNwsAp7/XT2S5jh5Z3Ax5miX+X0irDsGvePsOeEhMJ3pvc5az1eyxWRwUeY1qdW1sFKvxpAxBakROVhp1hjDX51HOtfUwdXzLGPu9INp+0qMQX3DiN7pL4UsaWhiGTzTREaXmwnF6KLELDldFDxDXkVpAtGbxV2AE9BtzOhL7RYSFSZRVLy3l3XRJoCxOAORX01bJAZcXBKydSvQpXwXtz5vXxPyL0QpYNVO5mSPhWUIx0KH5Y5L98kaIm2i2pat75/KY3JDJ2Lg/b3buZ3SBPAtmYRRCOAvMk6GWs8DY25M69zguIfzD3tj4oZ08zcziI11rPUjeG0NtYDYJAFuVSuXcGA5ST+kVS7Qv5ggjPlXxLl8QxFcJwjM7mjhg8n2RWlu0eSCdyCwiEF62q9ukf7XfUErVvlFIGMEENroA590"
+  "signed_manifest": "{\"schema\":1,\"product\":\"eclipse-client\",\"version\":\"1.0.13-beta-17\",\"channel\":\"beta\",\"notes\":\"# Ecliptic Launcher Beta 17.2\\r\\n\\r\\nInstall or update to Beta 17.2 to get support for Ecliptic’s tester channel. The public launcher is available to everyone. Future private previews appear in the launcher when you sign in with an owner-approved tester account.\\r\\n\\r\\n- **Friends:** See which invitations you’ve read, distinguish sent and received invites, and keep the last available server artwork. Recent filters out players you’ve already added.\\r\\n- **Servers:** Set RAM in GB, choose compatible Minecraft versions and server software, and edit supported properties before first start. Playit uses the same pairing flow in Settings and the server wizard.\\r\\n- **Updates:** Go to **Settings → About Ecliptic → Check for updates** to check for available builds.\\r\\n\\r\\n## Before testing\\r\\n\\r\\nThis is the same Windows installer tested in the private preview. The Windows installer is unsigned. Ecliptic verifies signed update metadata and checks the downloaded components before installing them.\\r\\n\",\"components\":[{\"id\":\"app\",\"role\":\"app\",\"required\":true,\"target\":\"\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/app.zip\",\"download_size\":108354152,\"installed_size\":144005120,\"sha256\":\"ee537dd5b8f838a312c77e3d1f0776e619be6da7543af3475dbcc58f60a3bad7\"},{\"id\":\"jre21\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre21\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/jre21.zip\",\"download_size\":43074741,\"installed_size\":126947563,\"sha256\":\"79642a189db782fd3b186ccc425f43f031a467fd7db144ab8c1e058637c1b399\"},{\"id\":\"jre25\",\"role\":\"runtime\",\"required\":false,\"target\":\"java/jre25\",\"format\":\"zip\",\"url\":\"https://github.com/Brezzeyboi/ecliptic-releases/releases/download/v1.0.13-beta-17/jre25.zip\",\"download_size\":43398639,\"installed_size\":127063172,\"sha256\":\"de38adf8ee27e2009b609855c5077ae6cca498b5881e773d23f6d1941bb74d10\"}],\"issued_at\":1797164888,\"expires_at\":1799756888}",
+  "manifest_signature": "RifhKO0cRimPelJsv0cLcCj+KaL/z/MA+KqrypoZqTuNGKmkvci24jeHASB4XK0VW9ZniMM4lbeKZ1VXxibBmj2z6kaFjpGjAlctCB5iNGktPoXitg8j1TgB0Stpf2PCAeBFjnAuwkMuXeZWPLPWhYgkjnw5sHKy8QlbdlJsIuJRMjwavPHl2C9oLZHqbVcazF4ITPb7MBIiAl4Xzcb4s9+ybz05VpQ6cgpRdXTs2PyJ4wQQJKLvu3Zc7YvLndaNy1cAYY1hhn9Z0mpRQPK3F8JfOYKKA2sN2n/BkOK03h9pwhtMgLLN3Fm2/19mLDAcwx/9J34xTuawyZjBBfT4Fvodc3Dip2lkqIzapDesueIhjOAi8M9Obr4yQO1441wG6/0FG9vXWNsKCWdZEKATX3VER6urqQNmYLscdRv+e+j8xG6UVEx/VQHEsKOGiOA6cKIupWNiMjW8eDWcoHIn+kz0+a4AEvQZss/hMBxgaYtvl/C5uVBcBt409Z90Zp3W"
 }
